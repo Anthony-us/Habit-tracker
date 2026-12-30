@@ -2,7 +2,7 @@ import { Header } from "./components/Header"
 import { HabitForm } from "./components/HabitForm"
 import { HabitList } from "./components/HabitList"
 import { HabitProvider } from "./context/HabitProvider"
-import { useEffect, useState } from "react"
+import { useState } from "react"
 import { addWeeks, eachDayOfInterval, endOfWeek, startOfWeek } from "date-fns"
 
 export default function App(){
